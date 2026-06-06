@@ -1,0 +1,7 @@
+* RC低通滤波器示例
+V1 1 0 DC 5V AC 1V
+R1 1 2 1k
+C1 2 0 1u
+.ac dec 10 1 100k
+.tran 10u 5m
+.end

@@ -1,0 +1,8 @@
+* 二极管半波整流电路示例
+V1 1 0 SIN(0 5 60)
+D1 1 2 D1N4148
+R1 2 0 1k
+C1 2 0 10u
+.model D1N4148 D(Is=1e-14 n=1.0 Cjo=2p Vj=0.7)
+.tran 10u 50m
+.end
